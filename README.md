@@ -72,3 +72,7 @@ crontab crontab-backup.txt
 - Standard Linux utilities
 
 No dependencies. No install required. Just copy the scripts and run.
+
+---
+
+For an overview of all my other projects, see https://adegard.github.io/blog/
